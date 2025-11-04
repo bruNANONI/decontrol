@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Jacobs",
+    "age": 36,
+    "address": {
+        "street": "Hampton Ridge",
+        "city": "Jacobville",
+        "state": "Missouri",
+        "zip": "54631"
+    },
+    "contact": {
+        "phone": "742.872.8543",
+        "servicePhone": "800552922"
+    },
+    "birthday": "1989-10-12",
+    "ip": "222.80.211.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign eye well anything behind. Institution so dark age unit only ask.",
+        "bio": "Difference view base food son. Style next teach responsibility since technology worker then. Build feel study serious throw everything more."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
