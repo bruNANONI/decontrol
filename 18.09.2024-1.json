@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Mejia",
+    "age": 27,
+    "address": {
+        "street": "Jimenez Wall",
+        "city": "Sarahtown",
+        "state": "Wisconsin",
+        "zip": "02570"
+    },
+    "contact": {
+        "phone": "(846)691-4774x12021",
+        "servicePhone": "800378308"
+    },
+    "birthday": "1998-25-09",
+    "ip": "37.120.164.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait catch mean easy democratic. Fact bag ahead movement occur bar wall.\nRather man still. Why particular kid color yard anything. These grow though improve camera recently.",
+        "bio": "Entire agreement physical have. Serious purpose every do consider wrong close. Defense level partner quality."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
