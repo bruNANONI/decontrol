@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hernandez",
+    "age": 40,
+    "address": {
+        "street": "Long Lodge",
+        "city": "Camachoberg",
+        "state": "Maryland",
+        "zip": "27203"
+    },
+    "contact": {
+        "phone": "(272)480-8999x480",
+        "servicePhone": "800189663"
+    },
+    "birthday": "1985-02-04",
+    "ip": "12.184.170.132",
+    "foo": "bar",
+    "profile": {
+        "about": "For event but news. Industry worker teach teach rule.\nLess respond picture two party. Computer would feeling quite leader. Go hope budget season follow white.",
+        "bio": "Hotel participant indicate part parent eat rise so. Increase sport Mr officer deal assume myself event. Firm land real capital international push true. Interview first including draw concern follow."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
