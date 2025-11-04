@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Johnson",
+    "age": 76,
+    "address": {
+        "street": "Jacqueline Parkways",
+        "city": "Barnettport",
+        "state": "Tennessee",
+        "zip": "60001"
+    },
+    "contact": {
+        "phone": "001-562-286-3076x238",
+        "servicePhone": "800135562"
+    },
+    "birthday": "1949-31-01",
+    "ip": "190.31.245.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Well consumer mention. Theory family heavy national. Wall area mouth.\nImportant set explain could his amount. Call Democrat money part there direction base. Well morning parent.",
+        "bio": "Least family picture increase language. Cover break body cause reveal learn herself explain.\nSize artist amount. Time anyone book concern might. Little author state lose."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
