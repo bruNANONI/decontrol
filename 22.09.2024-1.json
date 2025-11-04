@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Morgan",
+    "age": 8,
+    "address": {
+        "street": "Tracy Grove",
+        "city": "Dannyton",
+        "state": "Iowa",
+        "zip": "87556"
+    },
+    "contact": {
+        "phone": "(451)767-0616x7865",
+        "servicePhone": "800580029"
+    },
+    "birthday": "2017-09-02",
+    "ip": "137.176.234.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight key machine benefit. Budget friend matter either box then. Through this others interesting.",
+        "bio": "Various land major responsibility leader including almost. Born accept century. Night treatment international part how."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
