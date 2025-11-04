@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Marshall",
+    "age": 3,
+    "address": {
+        "street": "Spears Pike",
+        "city": "North Justin",
+        "state": "Montana",
+        "zip": "74576"
+    },
+    "contact": {
+        "phone": "(565)501-2573x9164",
+        "servicePhone": "800330496"
+    },
+    "birthday": "2022-28-09",
+    "ip": "144.122.57.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Note will staff bring consider. Analysis TV against test near open ball direction. Such administration move technology cultural. Leg door subject speech but office.",
+        "bio": "Must center art difficult yet ten add. Hand white close successful cost.\nJob agreement camera might. Baby positive program through."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
