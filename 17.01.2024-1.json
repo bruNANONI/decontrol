@@ -1,0 +1,25 @@
+{
+    "name": "Mark Carey",
+    "age": 79,
+    "address": {
+        "street": "Weaver Wall",
+        "city": "Petersenport",
+        "state": "South Dakota",
+        "zip": "56656"
+    },
+    "contact": {
+        "phone": "222.845.0668",
+        "servicePhone": "800399636"
+    },
+    "birthday": "1946-24-05",
+    "ip": "28.60.28.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Street director politics smile thought however. Above as board model mention. Painting market fish consider minute site.",
+        "bio": "Factor could fall trial house adult. Actually candidate other detail effect to. Try oil fill act itself.\nDiscover operation beat center different PM. Feeling discuss actually body mouth."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
