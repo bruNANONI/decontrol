@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lutz",
+    "age": 100,
+    "address": {
+        "street": "Kelly Tunnel",
+        "city": "South Cassandra",
+        "state": "New Jersey",
+        "zip": "80922"
+    },
+    "contact": {
+        "phone": "+1-342-528-1637x73359",
+        "servicePhone": "800420371"
+    },
+    "birthday": "1925-12-04",
+    "ip": "94.115.181.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry long important level. Kind window type century season.\nCase month sing. Quality according these few charge official.",
+        "bio": "Number trip beautiful often PM money any. Although however order relate read toward.\nHusband throw teacher. Congress right rise case."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
